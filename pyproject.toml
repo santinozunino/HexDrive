@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kwi-explorer"
+version = "0.1.0"
+description = "Cross-platform KWI inspection, extraction, and emulator scaffold"
+requires-python = ">=3.10"
+dependencies = [
+    "PySide6>=6.7",
+    "cryptography>=44",
+    "py7zr>=0.22",
+    "zstandard>=0.23",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyinstaller>=6.15"]
+
+[project.scripts]
+kwi-explorer = "kwi_explorer.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
