@@ -1,16 +1,26 @@
 About
 
-HEXDRIVE is a vibecoded automotive firmware exploration tool that allows you to inspect, emulate, and extract firmware from CMU systems.
+HEXDRIVE is an automotive firmware exploration tool designed to inspect, emulate, and extract firmware from CMU systems.
 
-Please note: This project is still under development. Bugs, unexpected behavior, and incomplete features are expected.
-Current Limitations
+The project is currently under active development. Expect occasional bugs, incomplete features, and unexpected behavior.
 
-    Extracting certain firmware requires the appropriate decryption key.
-    Firmware extraction functionality is still being improved.
-    Emulation capabilities may be incomplete.
+⚠️ Current Limitations
+Some firmware extraction operations require the appropriate decryption key.
+Firmware extraction functionality is still being improved.
+Emulation capabilities are not yet fully implemented.
+🚀 Getting Started
 
-Building
+You don't need to compile anything to use HEXDRIVE!
 
-Building the program is not neccesary, since theres a .exe or a .sh file
+Precompiled executables are already included:
 
-If you want to build the program, Follow the instructions:
+Windows: Run the .exe file.
+Linux: Run the .sh script.
+Building from Source
+
+If you prefer to compile HEXDRIVE yourself, follow the build instructions below:
+
+Clone the repository.
+Install the required dependencies.
+Follow the build instructions for your operating system.
+Compile and run HEXDRIVE.
